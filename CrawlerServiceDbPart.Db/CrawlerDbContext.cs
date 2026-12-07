@@ -5,6 +5,7 @@ using CrawlerServiceRoot.Domain.ContentsAnalysis;
 using CrawlerServiceRoot.Domain.ExtensionModels;
 using CrawlerServiceRoot.Domain.HostModels;
 using CrawlerServiceRoot.Domain.HostsByBatches;
+using CrawlerServiceRoot.Domain.PseudoFolders;
 using CrawlerServiceRoot.Domain.Robots;
 using CrawlerServiceRoot.Domain.SchemeModels;
 using CrawlerServiceRoot.Domain.TaskModels;
@@ -37,6 +38,7 @@ public sealed class CrawlerDbContext : DbContext, ICrawlerServiceApplicationDbCo
     public DbSet<ExtensionModel> Extensions => Set<ExtensionModel>();
     public DbSet<HostByBatch> HostsByBatches => Set<HostByBatch>();
     public DbSet<HostModel> Hosts => Set<HostModel>();
+    public DbSet<PseudoFolder> PseudoFolders => Set<PseudoFolder>();
     public DbSet<Robot> Robots => Set<Robot>();
     public DbSet<SchemeModel> Schemes => Set<SchemeModel>();
     public DbSet<Term> Terms => Set<Term>();

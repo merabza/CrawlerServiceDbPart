@@ -21,5 +21,9 @@ public sealed class UrlModelConfiguration : IEntityTypeConfiguration<UrlModel>
         builder.HasOne(d => d.HostNavigation).WithMany(p => p.Urls).HasForeignKey(d => d.HostId);
         builder.HasOne(d => d.ExtensionNavigation).WithMany(p => p.Urls).HasForeignKey(d => d.ExtensionId);
         builder.HasOne(d => d.SchemeNavigation).WithMany(p => p.Urls).HasForeignKey(d => d.SchemeId);
+
+        //Hosts-დან Urls-ზე კასკადის ორი გზა რომ არ გაჩნდეს, ფსევდოფოლდერთან კავშირი კასკადური არ არის
+        builder.HasOne(d => d.PseudoFolderNavigation).WithMany(p => p.Urls).HasForeignKey(d => d.PseudoFolderId)
+            .OnDelete(DeleteBehavior.ClientSetNull);
     }
 }
