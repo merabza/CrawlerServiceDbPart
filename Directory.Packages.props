@@ -6,8 +6,8 @@
   <ItemGroup>
     <PackageVersion Include="CrawlerServiceRoot.Application.Abstractions" Version="0.0.9838.24664" />
     <PackageVersion Include="CrawlerServiceRoot.Domain" Version="0.0.9838.24664" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="11.0.0" />
-    <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.35.0.4138" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="11.0.1" />
+    <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.38.0.16364" />
     <PackageVersion Include="SystemTools.DatabaseToolsShared" Version="1.0.9832.25741" />
   </ItemGroup>
 </Project>
