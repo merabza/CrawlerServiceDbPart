@@ -3,6 +3,7 @@ using CrawlerServiceRoot.Domain.Batches;
 using CrawlerServiceRoot.Domain.BatchParts;
 using CrawlerServiceRoot.Domain.ContentsAnalysis;
 using CrawlerServiceRoot.Domain.ExtensionModels;
+using CrawlerServiceRoot.Domain.HostContentBlocks;
 using CrawlerServiceRoot.Domain.HostModels;
 using CrawlerServiceRoot.Domain.HostsByBatches;
 using CrawlerServiceRoot.Domain.PseudoFolders;
@@ -36,6 +37,7 @@ public sealed class CrawlerDbContext : DbContext, ICrawlerServiceApplicationDbCo
     public DbSet<BatchPart> BatchParts => Set<BatchPart>();
     public DbSet<ContentAnalysis> ContentsAnalysis => Set<ContentAnalysis>();
     public DbSet<ExtensionModel> Extensions => Set<ExtensionModel>();
+    public DbSet<HostContentBlock> HostContentBlocks => Set<HostContentBlock>();
     public DbSet<HostByBatch> HostsByBatches => Set<HostByBatch>();
     public DbSet<HostModel> Hosts => Set<HostModel>();
     public DbSet<PseudoFolder> PseudoFolders => Set<PseudoFolder>();
