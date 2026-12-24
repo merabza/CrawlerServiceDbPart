@@ -4,10 +4,10 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="CrawlerServiceRoot.Application.Abstractions" Version="0.0.9848.22792" />
-    <PackageVersion Include="CrawlerServiceRoot.Domain" Version="0.0.9848.22792" />
+    <PackageVersion Include="CrawlerServiceRoot.Application.Abstractions" Version="0.0.9854.23496" />
+    <PackageVersion Include="CrawlerServiceRoot.Domain" Version="0.0.9854.23496" />
     <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="11.0.1" />
     <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.38.0.16364" />
-    <PackageVersion Include="SystemTools.DatabaseToolsShared" Version="1.0.9839.31113" />
+    <PackageVersion Include="SystemTools.DatabaseToolsShared" Version="1.0.9854.23417" />
   </ItemGroup>
 </Project>
